@@ -1,0 +1,13 @@
+{
+  "model": "LogisticRegression GridSearch (C=0.5)",
+  "threshold": 0.6000000000000003,
+  "accuracy": 0.7782515991471215,
+  "train_accuracy": 0.7896888888888889,
+  "train_recall": 0.711705685618729,
+  "recall_churn": 0.7299465240641712,
+  "precision_churn": 0.5640495867768595,
+  "f1_churn": 0.6363636363636364,
+  "roc_auc": 0.8398931516635518,
+  "n_train": 5625,
+  "n_test": 1407
+}
